@@ -49,10 +49,6 @@ This project predicts house prices using machine learning regression algorithms.
 
 The Random Forest Regressor achieved the best performance and was selected as the final model.
 
-## 📷 Project Screenshots
-
-(Add your screenshots here after uploading them to GitHub.)
-
 ## 👨‍💻 Author
 
 Rafeeq Ur Rahman
